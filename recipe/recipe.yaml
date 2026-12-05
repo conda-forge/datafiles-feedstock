@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: datafiles
-  version: '2.6'
+  version: "2.6.1"
   build_number: 0
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/datafiles-${{ version }}.tar.gz
-  sha256: 11af45ec55e0b5b29d2fd5e4ad5d4cde9c3bb61fd137d2c5a8231a3b3d2525b7
+  sha256: d4fac9e6a5ded01dceb720c8499e2352d9a2f3b5c58e5dde7aa8b46c8cb54fbc
 
 build:
   number: ${{ build_number }}
